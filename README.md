@@ -10,7 +10,8 @@ Plain HTML and CSS with no build step and no dependencies. It works on any stati
 |---|---|
 | `index.html` | Home: who we are, vision and mission, Nexfinity, who we serve, principles |
 | `about.html` | Story, vision, mission, values, leadership, company facts |
-| `products.html` | Nexfinity and its three products, each linking to nexfinity.ai |
+| `products.html` | Nexfinity and its three products (linking to nexfinity.ai), plus Opsight |
+| `opsight.html` | Opsight product page: AI video analytics on existing CCTV for restaurant chains |
 | `careers.html` | Why join, open roles, hiring process |
 | `contact.html` | Company contacts, with product enquiries sent to Nexfinity |
 | `privacy.html`, `terms.html` | Draft legal pages for this website |
@@ -33,7 +34,7 @@ What's needed:
 
 Also review the draft vision, mission, values and story copy, and change anything that doesn't sound like you.
 
-The header, nav and footer are repeated in every page. If you change one, change it in all seven pages.
+The header, nav and footer are repeated in every page. If you change one, change it in all eight pages.
 
 ## Run locally
 
